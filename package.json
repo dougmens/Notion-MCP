@@ -1,0 +1,14 @@
+{
+  "name": "notion-companion-mcp",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@notionhq/client": "^2.2.14",
+    "cors": "^2.8.5",
+    "express": "^4.18.3"
+  }
+}

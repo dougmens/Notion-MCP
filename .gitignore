@@ -1,0 +1,11 @@
+# Local secrets
+.env
+**/.env
+
+# Local junk
+.DS_Store
+**/.DS_Store
+
+# Local logs / scratch
+grok_logs.csv
+grokpilot_standby_journal.txt
